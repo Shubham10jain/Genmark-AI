@@ -1,0 +1,13 @@
+README.md
+setup.py
+genmark/__init__.py
+genmark/cli.py
+genmark/extractor.py
+genmark/schema.py
+genmark/tagger.py
+genmark.egg-info/PKG-INFO
+genmark.egg-info/SOURCES.txt
+genmark.egg-info/dependency_links.txt
+genmark.egg-info/entry_points.txt
+genmark.egg-info/requires.txt
+genmark.egg-info/top_level.txt

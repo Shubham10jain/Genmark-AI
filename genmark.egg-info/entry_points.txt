@@ -1,0 +1,2 @@
+[console_scripts]
+genmark = genmark.cli:main
